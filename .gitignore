@@ -1,0 +1,42 @@
+# Environnements
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# Données et modèles lourds (ne jamais push sur GitHub)
+data/
+datasets/
+checkpoints/
+checkpoints_ldm/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.h5
+
+# Images générées / sorties
+outputs/
+results/
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Stable Diffusion / HuggingFace cache
+.cache/
+huggingface/
+models--*/
+
+# OS / OneDrive
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
